@@ -1,0 +1,11 @@
+Browser OCR assets
+
+Tesseract.js core 5.0.0 (LSTM and SIMD LSTM builds):
+https://github.com/naptha/tesseract.js-core/tree/v5.0.0
+Japanese fast recognition data:
+https://github.com/tesseract-ocr/tessdata_fast/blob/main/jpn.traineddata
+Both are distributed under Apache License 2.0. See LICENSE.
+
+Tesseract.js 5.0.4 and its worker are loaded from cdnjs.
+https://github.com/naptha/tesseract.js/tree/v5.0.4
+Documents are processed in the browser worker; no OCR service is called.
